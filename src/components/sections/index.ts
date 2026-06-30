@@ -1,0 +1,9 @@
+export { AboutSection } from "./about-section";
+export { ContactSection } from "./contact-section";
+export { CredentialsSection } from "./credentials-section";
+export { DifferentiatorsSection } from "./differentiators-section";
+export { EducationSection } from "./education-section";
+export { ExperienceSection } from "./experience-section";
+export { FaqSection } from "./faq-section";
+export { HeroSection } from "./hero-section";
+export { ServicesSection } from "./services-section";
